@@ -109,7 +109,7 @@ const App = () => {
             <i class="ri-question-line text-gray-400 text-2xl absolute top-[2%] right-[94%]"></i>
 
           <div className="body w-[85%] md:w-[85%] xl:w-[80%] leading-5 md:leading-5 lg:leading-6 xl:leading-7">
-            <p className="text-gray-400 text-xs md:text-sm lg:text-base xl:text-base wrap-break">Hello! I’m Dave, your sales rep here from Salesforce. I've been working at this awesome company for 3 years now.</p>
+            <p className="text-gray-400 text-xs md:text-sm lg:text-base xl:text-base wrap-break">Hello! I'm Dave, your sales rep here from Salesforce. I've been working at this awesome company for 3 years now.</p>
             <p className="text-gray-400 mt-2 text-xs md:text-sm lg:text-base xl:text-base wrap-break">I was born and raised in Albany, NY& have been living in Santa Carla for the past 10 years my wife Tiffany and my 4 year old twin daughters- Emma and Ella. Both of them are just starting school, so my calender is usually blocked between 9-10 AM. This is a...</p>
           </div>
         </div>
@@ -156,16 +156,16 @@ const App = () => {
 
           <div
         ref={scrollRef}
-        className="img h-[65%] w-[88%] flex items-end space-x-5 overflow-x-auto scroll-smooth scrollbar-hide"
+        className="img h-[65%] w-[86%] flex items-end justify-around space-x-6 overflow-x-auto scroll-smooth scrollbar-hide"
       >
         {images.map((imageSrc, index) => (
-          <div key={index} className="h-[90%] w-[30%] shrink-0 flex items-end justify-center">
+          <div key={index} className="h-[90%] w-[30%] shrink-0 flex items-end ">
             <img
-              className="h-[87%] w-[90%] object-cover rounded-xl grayscale hover:grayscale-0 
+              className="h-[90%] w-[99%] object-cover rounded-xl grayscale hover:grayscale-0 
                    transition-all duration-500 ease-in-out 
                    hover:-translate-y-2 hover:rotate-[-2deg]
                    hover:shadow-[0px_10px_25px_rgba(0,0,0,0.5)]
-                   hover:h-[99%] hover:w-[99%]
+                   hover:h-[94%] hover:w-full hover:scale-108
                    relative z-10"
               src={imageSrc}
               alt={`img-${index}`}
